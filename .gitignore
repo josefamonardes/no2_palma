@@ -1,0 +1,13 @@
+# Resultados voluminosos que regeneran los notebooks
+/data/multivariante/*.parquet
+/data/comparacion/*.parquet
+
+# Python, Jupyter y archivos temporales
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+~$*
+.DS_Store
+Thumbs.db
